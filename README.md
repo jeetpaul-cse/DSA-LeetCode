@@ -7,6 +7,7 @@ My LeetCode solutions in C++, organized by DSA topics including Arrays, Strings,
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0152-maximum-product-subarray) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -15,4 +16,5 @@ My LeetCode solutions in C++, organized by DSA topics including Arrays, Strings,
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0053-maximum-subarray) |
+| [0152-maximum-product-subarray](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0152-maximum-product-subarray) |
 <!---LeetCode Topics End-->
