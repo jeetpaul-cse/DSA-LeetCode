@@ -8,13 +8,31 @@ My LeetCode solutions in C++, organized by DSA topics including Arrays, Strings,
 | ------- |
 | [0053-maximum-subarray](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0152-maximum-product-subarray) |
+| [0169-majority-element](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0169-majority-element) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0152-maximum-product-subarray) |
+## Hash Table
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/jeetpaul-cse/DSA-LeetCode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
