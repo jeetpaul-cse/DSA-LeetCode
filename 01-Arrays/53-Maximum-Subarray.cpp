@@ -1,4 +1,6 @@
-// Kadane's Algorithm - Maximum Subarray Sum
+// LeetCode 53 - Maximum Subarray
+// Topic: Array
+// Algorithm: Kadane's Algorithm
 // Time Complexity: O(n)
 // Space Complexity: O(1)
 
